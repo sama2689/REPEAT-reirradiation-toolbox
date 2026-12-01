@@ -30,4 +30,4 @@ Licence information will be added to the repository.
 
 ## Contributors
 1. Liam Bailey-Pioli
-2. Pratik Samant
+2. Pratik Samant (pratik.samant@oncology.ox.ac.uk)
