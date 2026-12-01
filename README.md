@@ -9,7 +9,7 @@ The framework supports:
 - Quantitative and qualitative registration evaluation
 - RTSTRUCT and RTDOSE propagation
 - Cumulative dose and DVH analysis
-- BED and EQD2 calculation
+- BED and EQD2 calculation and dose accumulation
 - A PySide6 graphical user interface
 
 ## Status
