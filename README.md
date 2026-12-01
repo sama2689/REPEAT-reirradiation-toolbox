@@ -27,3 +27,7 @@ Usage documentation will be added as development continues.
 ## Licence
 
 Licence information will be added to the repository.
+
+## Contributors
+1. Liam Bailey-Pioli
+2. Pratik Samant
