@@ -14,7 +14,7 @@ The framework supports:
 
 ## Status
 
-This repository contains research software developed as part of an MSc dissertation at the University of Oxford. It is currently a proof-of-concept and has **not been validated or commissioned for clinical use**.
+This repository contains research software developed as part of an MSc dissertation at the University of Oxford. It is currently a proof-of-concept and has **not been validated or commissioned for clinical use. It is for research and audit use only**. 
 
 ## Requirements
 
