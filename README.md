@@ -1,4 +1,4 @@
-# The **Re**irradiation **P**lan **E**valuation and Dose **A**ccumulation **T**oolbox (REPEAT) 
+ ## The REirradiation Plan Evaluation and dose Accumulation Toolbox (REPEAT) 
 
 An open-source Python framework for image registration and cumulative dose assessment in radiotherapy reirradiation.
 
@@ -9,12 +9,12 @@ The framework supports:
 - Quantitative and qualitative registration evaluation
 - RTSTRUCT and RTDOSE propagation
 - Cumulative dose and DVH analysis
-- BED and EQD2 calculation
+- BED and EQD2 calculation and dose accumulation
 - A PySide6 graphical user interface
 
 ## Status
 
-This repository contains research software developed as part of an MSc dissertation at the University of Oxford. It is currently a proof-of-concept and has **not been validated or commissioned for clinical use**.
+This repository contains research software developed as part of an MSc dissertation at the University of Oxford. It is currently a proof-of-concept and has **not been validated or commissioned for clinical use. It is for research and audit use only**. 
 
 ## Requirements
 
@@ -27,3 +27,7 @@ Usage documentation will be added as development continues.
 ## Licence
 
 Licence information will be added to the repository.
+
+## Contributors
+1. Liam Bailey-Pioli
+2. Pratik Samant (pratik.samant@oncology.ox.ac.uk)
