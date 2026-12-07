@@ -111,7 +111,7 @@ class EllipsoidKernelSampler:
         # candidate point from the ellipsoid centre along x, y, z.
         offsets = np.abs(self.points[candidates] - centre)
 
-        #offsets can also be interpreted as the vectors from the ellipsoid center to each candidate points
+        #offsets can also be interpreted as absolute components of the vectors from the ellipsoid center to each candidate points
  
         # STEP 3: Handle axes with zero radius.
         #
