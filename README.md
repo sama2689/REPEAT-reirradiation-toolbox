@@ -1,6 +1,6 @@
  ## The REirradiation Plan Evaluation and dose Accumulation Toolbox (REPEAT) 
 
-An open-source Python framework for image registration and cumulative dose assessment in radiotherapy reirradiation. This toolbox in particular is developed for uncertainty assessment in dose accumulation and contains worked examples of uncertainty quantification using various methodologies. 
+An open-source Python framework for image registration and cumulative dose assessment in radiotherapy reirradiation. This toolbox in particular is developed for uncertainty assessment in dose accumulation and contains worked examples of uncertainty quantification using various methodologies, but also supposed a multitude of basic functions to enable research and audit in other contexts. 
 
 The framework supports:
 
