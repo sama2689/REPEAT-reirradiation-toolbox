@@ -31,3 +31,6 @@ Licence information will be added to the repository.
 ## Contributors
 1. Liam Bailey-Pioli
 2. Pratik Samant (pratik.samant@oncology.ox.ac.uk)
+
+## Funder acknowledgement
+This work is funded by the NIHR Research for patient benefit fund (NIHR209963)
