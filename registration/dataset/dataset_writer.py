@@ -42,6 +42,13 @@ class DatasetWriter:
             if self._should_write(plan_path, overwrite):
                 dataset.plan.save_as(str(plan_path))
 
+        # Save the RTSTRUCT for lazy contour rasterisation
+        if dataset.rtstruct is not None:
+            rtstruct_path = directory / "rtstruct.dcm"
+
+            if self._should_write(rtstruct_path, overwrite):
+                dataset.rtstruct.save_as(str(rtstruct_path))
+
         # structures
         if dataset.rasterized_structures:
             structures_metadata = {
@@ -119,27 +126,51 @@ class DatasetWriter:
 
 
 class TransformWriter:
-    def write(
+    def write_set(
         self,
         collection: TransformSet,
         directory: str | Path,
         overwrite: bool = False,
     ) -> None:
+        """Write a TransformSet with its HDF5 files and JSON metadata."""
+
         directory = Path(directory)
         self._init_folder(directory)
 
         for record in collection.transforms.values():
             transform_path = self.transforms_directory / f"{record.id}.hdf5"
-            if self._should_write(transform_path, overwrite):
-                tx = self._prepare_transform_for_write(record.transform)
-                sitk.WriteTransform(tx, str(transform_path))
 
-        # always update metadata for any changes
+            self.write_transform(
+                record.transform,
+                transform_path,
+                overwrite=overwrite,
+            )
+
+        # Always update metadata for any changes.
         metadata_path = self.transforms_directory / "transforms_metadata.json"
         metadata = self._create_metadata(collection)
 
         with open(metadata_path, "w", encoding="utf-8") as f:
             json.dump(metadata, f, indent=2)
+
+
+    def write_transform(
+            self,
+            transform: sitk.Transform,
+            path: str | Path,
+            overwrite: bool = False,
+            ) -> None:
+        """Write an individual transform to HDF5."""
+
+        path = Path(path)
+
+        if not self._should_write(path, overwrite):
+            return
+
+        path.parent.mkdir(parents=True, exist_ok=True)
+
+        transform = self._prepare_transform_for_write(transform)
+        sitk.WriteTransform(transform, str(path))
 
     def _init_folder(self, directory: Path) -> None:
         if not directory.is_dir():
